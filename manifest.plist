@@ -17,7 +17,7 @@
          <key>metadata</key>
          <dict>
             <key>bundle-identifier</key>
-            <string>com.odyssey.taurine</string>
+            <string>com.alfie.TrollInstallerX</string>
             <key>bundle-version</key>
             <string>1.1.1</string>
             <key>kind</key>
